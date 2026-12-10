@@ -68,6 +68,7 @@ Friends-only direct messaging is not implemented in the current UI. Legacy
 preview fixtures remain under `mobile/src/data/` but are not imported by the
 active screens. They must not become a fallback for unavailable backend data.
 
+
 Repository wiring does not establish that deployed tables, grants, policies,
 or RPCs support every operation. Migration files distinguish owner-reported
 application from unapplied drafts. Confirm deployment state and exercise real
